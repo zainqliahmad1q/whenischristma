@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>When Is Christmas? Dates, Countdown, Traditions and More</title>
+<meta name="description" content="When is Christmas? Christmas Day is December 25 — see the 2026 dates and weekdays, countdown units, Christmas Eve, traditions, meaning and a simple planning timeline.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --wine-deep:#3A0E1C;
+  --wine:#6B1B30;
+  --wine-2:#8E2A44;
+  --frost:#3F7FA6;
+  --frost-2:#79AFCD;
+  --frost-soft:#E9F2F8;
+  --sand:#C0913F;
+  --sand-soft:#FAF1DF;
+  --ink:#24161B;
+  --ink-soft:#6A5A5F;
+  --bg:#FAF7F5;
+  --bg-2:#F0E9E6;
+  --surface:#FFFFFF;
+  --line:#E7DDD9;
+  --wrap:1180px;
+  --display:"Outfit",system-ui,sans-serif;
+  --body:"Lato",system-ui,sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body{font-family:var(--body);background:var(--bg);color:var(--ink);font-size:17.5px;line-height:1.82;-webkit-font-smoothing:antialiased}
+.wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 24px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--frost);display:inline-flex;align-items:center;gap:10px;margin-bottom:16px}
+.eyebrow:before{content:"";width:22px;height:2px;background:var(--wine-2)}
+
+/* ---------- HEADER (single line) ---------- */
+.site-header{position:sticky;top:0;z-index:60;background:rgba(250,247,245,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;align-items:center;gap:24px;height:70px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none}
+.brand-mark{width:38px;height:38px;border-radius:11px;background:var(--wine);display:grid;place-items:center;flex:none}
+.brand-mark svg{width:19px;height:19px}
+.brand-text{font-family:var(--display);font-weight:800;font-size:18px;letter-spacing:-.035em;line-height:1}
+.brand-text i{display:block;font-family:var(--body);font-style:normal;font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--frost);margin-top:4px}
+.nav{display:flex;align-items:center;gap:22px;margin-left:auto}
+.nav a{font-size:15px;color:var(--ink-soft);text-decoration:none;padding:5px 0;border-bottom:2px solid transparent;transition:.18s;white-space:nowrap}
+.nav a:hover{color:var(--wine);border-bottom-color:var(--frost)}
+.header-cta{flex:none;font-size:14px;font-weight:700;background:var(--wine);color:#fff;text-decoration:none;padding:11px 21px;border-radius:8px;transition:.18s;white-space:nowrap}
+.header-cta:hover{background:var(--wine-deep)}
+.nav-toggle{display:none;margin-left:auto;background:none;border:1px solid var(--line);border-radius:8px;padding:9px 11px;cursor:pointer}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);margin:3px 0;border-radius:2px}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;overflow:hidden;padding:74px 0 78px;background:linear-gradient(150deg,#2B0913 0%,#6B1B30 58%,#8E2A44 100%);color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 2px,transparent 2px 16px)}
+.hero:after{content:"";position:absolute;left:-160px;bottom:-180px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(121,175,205,.32),transparent 66%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.16fr 1fr;gap:52px;align-items:center}
+.hero .eyebrow{color:var(--frost-2)}
+.hero .eyebrow:before{background:var(--sand)}
+h1{font-family:var(--display);font-weight:800;letter-spacing:-.04em;line-height:1.08;font-size:clamp(2rem,4.3vw,3.3rem)}
+h1 em{font-style:normal;color:var(--frost-2)}
+.hero p{margin-top:22px;color:rgba(255,255,255,.85);font-size:17.3px;max-width:60ch}
+.hero p + p{margin-top:15px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:15px;padding:14px 26px;border-radius:8px;transition:.2s}
+.btn-primary{background:var(--frost-2);color:#0E2C3C}
+.btn-primary:hover{background:#95C4DD;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.32)}
+.btn-ghost:hover{background:rgba(255,255,255,.2)}
+
+/* signature: december calendar */
+.cal{background:var(--surface);border-radius:16px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(20,4,10,.85)}
+.cal-top{background:var(--wine-deep);padding:15px 20px;display:flex;align-items:center;justify-content:space-between}
+.cal-top h4{font-family:var(--display);font-size:15.5px;font-weight:800;color:#fff;letter-spacing:-.02em}
+.cal-top span{font-size:10px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--frost-2)}
+.cal-body{padding:18px 18px 8px}
+.cal-row{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.cal-row.head{margin-bottom:6px}
+.cal-row.head span{text-align:center;font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.day{aspect-ratio:1/1;display:grid;place-items:center;border-radius:8px;font-size:13.5px;font-weight:700;color:var(--ink-soft);background:var(--bg)}
+.day.empty{background:transparent}
+.day.eve{background:var(--frost-soft);color:#22536E;box-shadow:inset 0 0 0 1.5px #BBD7E7}
+.day.xmas{background:var(--wine);color:#fff;box-shadow:0 6px 14px -6px rgba(107,27,48,.9)}
+.day.boxing{background:var(--sand-soft);color:#7C5E14;box-shadow:inset 0 0 0 1.5px #EBDCB8}
+.cal-key{display:flex;flex-wrap:wrap;gap:12px;padding:12px 18px 16px}
+.cal-key div{display:flex;align-items:center;gap:7px;font-size:12.2px;color:var(--ink-soft)}
+.cal-key i{width:11px;height:11px;border-radius:3px;flex:none}
+.cal-foot{background:var(--frost-soft);padding:13px 20px;font-size:12.5px;color:#22536E;line-height:1.55;border-top:1px solid #CFE2EE}
+
+/* ---------- SECTIONS ---------- */
+.section{padding:58px 0;border-bottom:1px solid var(--line)}
+.section:nth-of-type(even){background:var(--bg-2)}
+.section-head{max-width:74ch;margin-bottom:22px}
+h2{font-family:var(--display);font-weight:700;letter-spacing:-.035em;line-height:1.17;font-size:clamp(1.55rem,2.9vw,2.15rem)}
+h3{font-family:var(--display);font-weight:700;font-size:1.12rem;letter-spacing:-.02em;margin-bottom:5px;color:var(--ink)}
+.section p{max-width:74ch;color:var(--ink-soft)}
+.section p + p{margin-top:16px}
+.lead{font-size:19px;color:var(--ink)}
+.section a:not(.btn){color:var(--wine-2);font-weight:700;text-decoration:none;border-bottom:2px solid rgba(63,127,166,.8);transition:.18s}
+.section a:not(.btn):hover{color:var(--wine-deep);border-bottom-color:var(--wine-2)}
+.hero a:not(.btn){color:var(--frost-2);font-weight:700;text-decoration:none;border-bottom:2px solid rgba(192,145,63,.9)}
+.hero a:not(.btn):hover{color:#fff}
+
+/* pill list */
+.tick{list-style:none;display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 8px}
+.tick li{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 16px 10px 34px;position:relative;font-size:15px;font-weight:700;color:var(--ink)}
+.tick li:before{content:"";position:absolute;left:15px;top:50%;transform:translateY(-50%);width:8px;height:8px;border-radius:2px;background:var(--frost)}
+
+/* topic cards */
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:15px;margin:26px 0 6px}
+.topic{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:23px;border-left:3px solid var(--frost)}
+.topic p{font-size:15.2px;color:var(--ink-soft);max-width:none}
+
+/* note */
+.note{margin-top:24px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--frost);border-radius:12px;padding:20px 24px;max-width:74ch}
+.note strong{display:block;font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--frost);margin-bottom:7px}
+.note p{color:var(--ink);max-width:none}
+.note.wine{border-left-color:var(--wine-2)}
+.note.wine strong{color:var(--wine-2)}
+
+/* table */
+.table-scroll{margin:24px 0 6px;overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+table{width:100%;border-collapse:collapse;min-width:560px}
+thead th{background:var(--wine-deep);color:#fff;text-align:left;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;padding:16px 22px}
+tbody td{padding:15px 22px;border-top:1px solid var(--line);font-size:15.4px;color:var(--ink-soft)}
+tbody td:first-child{font-weight:700;color:var(--ink)}
+tbody tr:hover{background:#FDFAF9}
+
+/* ---------- FAQ ---------- */
+.faq{background:linear-gradient(180deg,#FCF9F8 0%,#F0E9E6 100%);border-bottom:1px solid var(--line)}
+.faq-list{margin-top:26px;max-width:900px;display:grid;gap:11px}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:14px;transition:border-color .2s,box-shadow .2s}
+.faq-item:hover{border-color:#D6C6C1}
+.faq-item.open{border-color:var(--wine-2);box-shadow:0 12px 26px -18px rgba(58,14,28,.6)}
+.faq-q{width:100%;background:none;border:none;cursor:pointer;text-align:left;color:var(--ink);font-family:var(--display);font-weight:700;font-size:16.3px;line-height:1.45;padding:19px 60px 19px 22px;position:relative;letter-spacing:-.02em}
+.faq-q:hover{color:var(--wine-2)}
+.faq-q:after{content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);width:27px;height:27px;border-radius:8px;background:var(--frost-soft);color:#22536E;font-size:17px;font-weight:700;line-height:27px;text-align:center;transition:transform .25s,background .2s}
+.faq-item.open .faq-q{color:var(--wine-2)}
+.faq-item.open .faq-q:after{transform:translateY(-50%) rotate(45deg);background:var(--wine-2);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:16px 22px 20px;color:var(--ink-soft);font-size:16.2px;max-width:72ch;border-top:1px solid var(--line)}
+.faq-item.open .faq-a{max-height:400px}
+
+/* ---------- FOOTER ---------- */
+.site-footer{background:#2B0913;color:rgba(255,255,255,.74);padding:52px 0 24px}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:42px}
+.site-footer .brand-text{color:#fff}
+.site-footer p{font-size:14.6px;margin-top:16px;max-width:44ch;line-height:1.75}
+.foot-title{font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--frost-2);margin-bottom:15px}
+.foot-links{list-style:none;display:grid;gap:10px}
+.foot-links a{color:rgba(255,255,255,.74);text-decoration:none;font-size:14.6px;transition:.18s}
+.foot-links a:hover{color:#fff}
+.socials{display:flex;gap:10px;margin-top:22px}
+.socials a{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);transition:.2s}
+.socials a:hover{background:var(--frost-2);border-color:var(--frost-2)}
+.socials svg{width:16px;height:16px;fill:#fff}
+.socials a:hover svg{fill:#0E2C3C}
+.foot-bottom{margin-top:38px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12.5px;color:rgba(255,255,255,.5)}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:42px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:800px){
+  .nav{position:absolute;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:0;padding:8px 24px 16px;display:none;margin-left:0}
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:11px 0;border-bottom:1px solid var(--line)}
+  .nav-toggle{display:block}
+  .header-cta{display:none}
+  body{font-size:16.5px}
+  .section{padding:44px 0}
+  .footer-grid{grid-template-columns:1fr;gap:32px}
+}
+:focus-visible{outline:3px solid var(--frost);outline-offset:3px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#79AFCD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3.5" y="5" width="17" height="15.5" rx="2.2"></rect><path d="M3.5 10h17"></path><path d="M8 3.5v3M16 3.5v3"></path><path d="M15.5 14.5h2v2h-2z" fill="#79AFCD"></path>
+        </svg>
+      </span>
+      <span class="brand-text">Merry Calendar<i>Christmas Dates</i></span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="#date">The date</a>
+      <a href="#dates2026">2026</a>
+      <a href="#countdown">Countdown</a>
+      <a href="#eve">Christmas Eve</a>
+      <a href="#prepare">Planning</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <a class="header-cta" href="https://whenischristmas.us/" target="_blank" rel="noopener">Live countdown</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Holiday Calendar</p>
+      <h1>When Is Christmas? Dates, Countdown, <em>Traditions and More</em></h1>
+
+      <p class="lead">Every year, as the holiday season approaches, millions of people search for <a href="https://whenischristmas.us/" target="_blank" rel="noopener">When Is Christmas</a> to find out the exact date, day of the week, and how much time remains until the celebration. Christmas is more than a single date on the calendar. It is a season associated with family gatherings, religious observances, festive meals, decorations, gifts, travel, and traditions shared across generations.</p>
+
+      <p>Whether you are planning a Christmas party, arranging a family trip, preparing gifts, or simply excited about the holiday, knowing the important Christmas dates can make preparation easier. This guide covers the Christmas date, countdown, Christmas Eve, traditions, planning tips, and other useful information.</p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#dates2026">2026 dates</a>
+        <a class="btn btn-ghost" href="#prepare">Plan ahead</a>
+      </div>
+    </div>
+
+    <aside class="cal" aria-label="December 2026 calendar with Christmas dates highlighted">
+      <div class="cal-top"><h4>December 2026</h4><span>At a glance</span></div>
+      <div class="cal-body">
+        <div class="cal-row head">
+          <span>Su</span><span>Mo</span><span>Tu</span><span>We</span><span>Th</span><span>Fr</span><span>Sa</span>
+        </div>
+        <div class="cal-row" style="margin-bottom:5px">
+          <span class="day empty"></span><span class="day empty"></span>
+          <span class="day">1</span><span class="day">2</span><span class="day">3</span><span class="day">4</span><span class="day">5</span>
+        </div>
+        <div class="cal-row" style="margin-bottom:5px">
+          <span class="day">6</span><span class="day">7</span><span class="day">8</span><span class="day">9</span><span class="day">10</span><span class="day">11</span><span class="day">12</span>
+        </div>
+        <div class="cal-row" style="margin-bottom:5px">
+          <span class="day">13</span><span class="day">14</span><span class="day">15</span><span class="day">16</span><span class="day">17</span><span class="day">18</span><span class="day">19</span>
+        </div>
+        <div class="cal-row" style="margin-bottom:5px">
+          <span class="day">20</span><span class="day">21</span><span class="day">22</span><span class="day">23</span>
+          <span class="day eve">24</span><span class="day xmas">25</span><span class="day boxing">26</span>
+        </div>
+        <div class="cal-row">
+          <span class="day">27</span><span class="day">28</span><span class="day">29</span><span class="day">30</span><span class="day">31</span>
+          <span class="day empty"></span><span class="day empty"></span>
+        </div>
+      </div>
+      <div class="cal-key">
+        <div><i style="background:#E9F2F8;box-shadow:inset 0 0 0 1.5px #BBD7E7"></i>Christmas Eve · Thu</div>
+        <div><i style="background:#6B1B30"></i>Christmas Day · Fri</div>
+        <div><i style="background:#FAF1DF;box-shadow:inset 0 0 0 1.5px #EBDCB8"></i>Boxing Day · Sat</div>
+      </div>
+      <p class="cal-foot">Advent begins earlier, on Sunday 29 November 2026.</p>
+    </aside>
+  </div>
+</section>
+
+<main>
+
+<!-- ================= WHEN ================= -->
+<section class="section" id="date">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The date</p>
+      <h2>When Is Christmas?</h2>
+    </div>
+    <p>Christmas Day is celebrated on December 25 every year in the Gregorian calendar. Unlike holidays that move to a different date annually, the traditional date of Christmas remains December 25.</p>
+    <p>However, the day of the week changes each year. In 2026, Christmas Day falls on Friday, December 25. This makes it useful to check the calendar when planning travel, work schedules, school holidays, family events, and Christmas celebrations.</p>
+    <p>The holiday season often begins well before Christmas Day. Many people start preparing in November or early December, while others begin planning several months in advance.</p>
+  </div>
+</section>
+
+<!-- ================= 2026 ================= -->
+<section class="section" id="dates2026">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">2026</p>
+      <h2>When Is Christmas 2026?</h2>
+    </div>
+    <p>Christmas 2026 will be celebrated on Friday, December 25, 2026. Christmas Eve will be Thursday, December 24, and the day after Christmas will be Saturday, December 26.</p>
+    <p>These dates can help with planning celebrations and arranging time away from work or school.</p>
+
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Christmas Date or Event</th><th>2026 Date</th><th>Day</th></tr></thead>
+        <tbody>
+          <tr><td>Advent begins</td><td>November 29, 2026</td><td>Sunday</td></tr>
+          <tr><td>Christmas Eve</td><td>December 24, 2026</td><td>Thursday</td></tr>
+          <tr><td>Christmas Day</td><td>December 25, 2026</td><td>Friday</td></tr>
+          <tr><td>Boxing Day</td><td>December 26, 2026</td><td>Saturday</td></tr>
+          <tr><td>New Year's Eve</td><td>December 31, 2026</td><td>Thursday</td></tr>
+          <tr><td>New Year's Day</td><td>January 1, 2027</td><td>Friday</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="margin-top:22px">The exact observance of these dates can vary by country, religion, workplace, and family tradition.</p>
+  </div>
+</section>
+
+<!-- ================= DAYS UNTIL ================= -->
+<section class="section" id="countdown">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Countdown</p>
+      <h2>How Many Days Until Christmas?</h2>
+    </div>
+    <p>One of the most popular Christmas-related searches is how many days until Christmas. The answer changes every day because Christmas is always approaching from the current date.</p>
+    <p>A <a href="https://whenischristmas.us/" target="_blank" rel="noopener">Christmas countdown</a> calculates the time remaining until December 25. Instead of manually counting calendar pages, a digital countdown can show the remaining time automatically.</p>
+    <p>Depending on the tool, visitors may be able to see the countdown in days, weeks, hours, minutes, and seconds. This is particularly useful when Christmas is only a few weeks away and people want to track the remaining preparation time.</p>
+  </div>
+</section>
+
+<!-- ================= UNITS ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Measurements</p>
+      <h2>Christmas Countdown in Different Units</h2>
+    </div>
+    <p>Not everyone wants to measure the wait in days. Some people prefer weeks, while children may find it more exciting to count the number of sleeps before Christmas.</p>
+    <p>A detailed countdown can display several measurements, including:</p>
+
+    <ul class="tick">
+      <li>Months until Christmas</li>
+      <li>Weeks until Christmas</li>
+      <li>Days until Christmas</li>
+      <li>Hours until Christmas</li>
+      <li>Minutes until Christmas</li>
+      <li>Seconds until Christmas</li>
+      <li>Sleeps until Christmas</li>
+      <li>Weekends remaining before Christmas</li>
+    </ul>
+
+    <p style="margin-top:22px">Each measurement provides a different way to understand how close Christmas is. A person planning a holiday trip might think in weeks, while someone waiting for Christmas morning might prefer hours or sleeps.</p>
+  </div>
+</section>
+
+<!-- ================= EVE ================= -->
+<section class="section" id="eve">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">December 24</p>
+      <h2>When Is Christmas Eve?</h2>
+    </div>
+    <p>Christmas Eve takes place on December 24, one day before Christmas Day. In 2026, Christmas Eve will be Thursday, December 24.</p>
+    <p>For many families, Christmas Eve is an important part of the celebration. Some attend religious services, prepare a special meal, exchange presents, visit relatives, or spend the evening watching seasonal movies.</p>
+    <div class="note">
+      <strong>Around the world</strong>
+      <p>In some cultures, the main Christmas gathering takes place on Christmas Eve rather than Christmas morning. This demonstrates how Christmas traditions can differ considerably around the world.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= MEANING ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Significance</p>
+      <h2>What Is the Meaning of Christmas?</h2>
+    </div>
+    <p>For Christians, Christmas commemorates the birth of Jesus Christ. Religious services, prayers, Scripture readings, and other Christian traditions are central to the celebration for many believers.</p>
+    <p>At the same time, Christmas has developed into a major cultural holiday celebrated in many different ways. Family meals, gift giving, decorations, music, charitable activities, and social gatherings have become important parts of the season.</p>
+    <p>The meaning of Christmas can therefore differ from one person to another. For some, its primary importance is religious, while others focus more heavily on family, generosity, community, and seasonal traditions.</p>
+  </div>
+</section>
+
+<!-- ================= WHY DEC 25 ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">History</p>
+      <h2>Why Is Christmas Celebrated on December 25?</h2>
+    </div>
+    <p>December 25 is the traditional date used by many Christian communities to celebrate the birth of Jesus. However, the Bible does not state that Jesus was born specifically on December 25.</p>
+    <p>The December 25 observance developed through Christian history and tradition. Different churches have also used different calendars, which means some Christian communities celebrate Christmas on a different date according to the Gregorian calendar.</p>
+    <div class="note wine">
+      <strong>In short</strong>
+      <p>Therefore, December 25 is best understood as the traditional Christmas date rather than a confirmed historical birth date.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TRADITIONS ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Customs</p>
+      <h2>Christmas Traditions Around the World</h2>
+    </div>
+    <p>Christmas celebrations can look very different depending on where you live. Families often combine religious customs with local culture and personal traditions.</p>
+    <p>Decorating Christmas trees, putting up lights, exchanging gifts, preparing special food, sending greeting cards, and listening to Christmas music are common activities in many places.</p>
+    <p>Children may look forward to Santa Claus, stockings, presents, and Christmas stories. Adults may focus on family dinners, travel, religious services, charitable activities, or reunions with relatives.</p>
+    <p>Some families also create unique traditions that are repeated every year. These personal customs can become some of the most memorable parts of the Christmas season.</p>
+  </div>
+</section>
+
+<!-- ================= PREPARE ================= -->
+<section class="section" id="prepare">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Preparation</p>
+      <h2>How to Prepare for Christmas</h2>
+    </div>
+    <p>Good preparation can make Christmas much more enjoyable. The holiday season can become stressful when shopping, cooking, travel, decorations, and family events are all left until the final days.</p>
+    <p>Start by deciding what you want the holiday to look like. If you are traveling, check transportation and accommodation arrangements early. If you are buying gifts, create a budget and decide what you need before visiting stores or shopping online.</p>
+    <p>Food preparation can also be planned in advance. Make a list of dishes, ingredients, and cooking times so that Christmas Day does not become unnecessarily hectic.</p>
+    <p>Decorations, greeting cards, family activities, and event schedules can also be organized before the busiest part of December.</p>
+  </div>
+</section>
+
+<!-- ================= TIMELINE ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Timeline</p>
+      <h2>Christmas Planning Timeline</h2>
+    </div>
+    <p>A simple timeline can help keep holiday preparations manageable.</p>
+
+    <div class="topics">
+      <div class="topic">
+        <h3>Weeks before December</h3>
+        <p>You can decide on a budget and identify major plans.</p>
+      </div>
+      <div class="topic">
+        <h3>As December begins</h3>
+        <p>Gift shopping, decorations, travel arrangements, and invitations can be finalized.</p>
+      </div>
+      <div class="topic">
+        <h3>The final week</h3>
+        <p>Focus on food preparation, wrapping gifts, and confirming important details.</p>
+      </div>
+    </div>
+
+    <div class="note wine">
+      <strong>Keep it simple</strong>
+      <p>The goal is not to make Christmas complicated. Early planning simply gives you more time to enjoy the people and traditions that matter most.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOLIDAY SEASON ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The season</p>
+      <h2>Christmas and the Holiday Season</h2>
+    </div>
+    <p>Christmas is part of a wider holiday period that includes several important dates. Christmas Eve occurs on December 24, Christmas Day on December 25, and Boxing Day on December 26 in countries where it is observed.</p>
+    <p>The year then moves toward New Year's Eve on December 31 and New Year's Day on January 1.</p>
+    <p>For many people, this period is associated with vacations, family gatherings, travel, shopping, celebrations, and time away from normal routines. Schools and workplaces may also have holiday breaks depending on the location.</p>
+  </div>
+</section>
+
+<!-- ================= SAME DATE ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Calendar</p>
+      <h2>Does Christmas Have the Same Date Every Year?</h2>
+    </div>
+    <p>Yes. Christmas Day is traditionally observed on December 25 in the Gregorian calendar.</p>
+    <p>What changes from year to year is the day of the week. This can affect how people plan their holiday because a Christmas falling on a Friday creates a different schedule from one falling on a Monday or Wednesday.</p>
+    <p>For this reason, searches such as "what day is Christmas," "when is Christmas," and "Christmas date" become especially useful when planning future holidays.</p>
+  </div>
+</section>
+
+<!-- ================= CONCLUSION ================= -->
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Conclusion</p>
+      <h2>Conclusion</h2>
+    </div>
+    <p class="lead">The answer to When Is Christmas is straightforward: Christmas Day is celebrated on December 25, and in 2026 it will fall on Friday, December 25. Christmas Eve will take place on December 24, followed by December 26, which is observed as Boxing Day in several countries.</p>
+    <p>Beyond the date, Christmas is a season filled with traditions, preparation, family gatherings, religious observances, food, gifts, and memorable experiences. A Christmas countdown can make the wait more exciting while helping you understand exactly how much time remains.</p>
+    <p>Whether you are planning a large celebration or simply looking forward to Christmas morning, knowing the important dates and preparing early can help you enjoy the holiday with less stress and more anticipation.</p>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section faq" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Questions</p>
+      <h2>Frequently Asked Questions</h2>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item open">
+        <button class="faq-q" aria-expanded="true">When is Christmas?</button>
+        <div class="faq-a"><p>Christmas Day is celebrated on December 25 every year in the Gregorian calendar. In 2026, Christmas will be on Friday, December 25.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">When is Christmas Eve?</button>
+        <div class="faq-a"><p>Christmas Eve is December 24. In 2026, it will fall on Thursday, December 24.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">What day is Christmas in 2026?</button>
+        <div class="faq-a"><p>Christmas Day 2026 will be Friday, December 25.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">How many days until Christmas?</button>
+        <div class="faq-a"><p>The number of days until Christmas changes every day. A live Christmas countdown can calculate the remaining time automatically based on the current date.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Is Christmas always on December 25?</button>
+        <div class="faq-a"><p>December 25 is the traditional Christmas date in the Gregorian calendar. Some Christian traditions use different calendars and therefore observe Christmas on a different Gregorian date.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Why do people use a Christmas countdown?</button>
+        <div class="faq-a"><p>A countdown makes it easy to see how much time remains until Christmas. It can display days, weeks, hours, minutes, or seconds and can also make the waiting period more exciting.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">What is the difference between Christmas Eve and Christmas Day?</button>
+        <div class="faq-a"><p>Christmas Eve is December 24, while Christmas Day is December 25. Many families celebrate on both dates, although their specific traditions may differ.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">When should I start preparing for Christmas?</button>
+        <div class="faq-a"><p>There is no universal starting date. Beginning several weeks early can make gift shopping, travel, meal planning, and decorating easier and reduce last-minute stress.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">Why is Christmas important?</button>
+        <div class="faq-a"><p>For Christians, Christmas celebrates the birth of Jesus Christ. It is also an important cultural holiday centered around family, generosity, community, traditions, and seasonal celebrations.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a href="#top" class="brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#79AFCD" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3.5" y="5" width="17" height="15.5" rx="2.2"></rect><path d="M3.5 10h17"></path><path d="M8 3.5v3M16 3.5v3"></path><path d="M15.5 14.5h2v2h-2z" fill="#79AFCD"></path>
+            </svg>
+          </span>
+          <span class="brand-text">Merry Calendar<i>Christmas Dates</i></span>
+        </a>
+        <p>Christmas dates and weekdays, countdown measurements, Christmas Eve customs, traditions and a simple planning timeline.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.25-1.5 1.55-1.5H16.7V4.6c-.3 0-1.3-.13-2.45-.13-2.42 0-4.08 1.48-4.08 4.2v2.23H7.45V14h2.72v8z"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M12 2.2a9.8 9.8 0 0 0-3.6 18.9c-.08-.75-.15-1.9.03-2.72.16-.74 1.05-4.7 1.05-4.7s-.27-.54-.27-1.33c0-1.25.72-2.18 1.62-2.18.77 0 1.14.58 1.14 1.27 0 .77-.49 1.93-.75 3-.21.9.45 1.63 1.34 1.63 1.6 0 2.84-1.69 2.84-4.13 0-2.16-1.55-3.67-3.77-3.67-2.57 0-4.08 1.93-4.08 3.92 0 .78.3 1.61.67 2.06.07.09.08.17.06.26-.07.28-.22.9-.25 1.02-.04.17-.13.2-.3.12-1.15-.53-1.87-2.2-1.87-3.54 0-2.88 2.09-5.53 6.03-5.53 3.17 0 5.63 2.26 5.63 5.27 0 3.15-1.98 5.68-4.74 5.68-.93 0-1.8-.48-2.1-1.05l-.57 2.18c-.2.79-.76 1.78-1.14 2.38A9.8 9.8 0 1 0 12 2.2z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.25.07 1.62.07 4.81s-.01 3.56-.07 4.81c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.43.16-1.06.36-2.23.41-1.25.06-1.62.07-4.85.07s-3.6-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.9 3.9 0 0 1-1.38-.9 3.9 3.9 0 0 1-.9-1.38c-.16-.43-.36-1.06-.41-2.23C2.21 15.56 2.2 15.19 2.2 12s.01-3.56.07-4.81c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.43-.16 1.06-.36 2.23-.41C8.44 2.21 8.8 2.2 12 2.2zm0 3.05A6.75 6.75 0 1 0 18.75 12 6.75 6.75 0 0 0 12 5.25zm0 11.13A4.38 4.38 0 1 1 16.38 12 4.38 4.38 0 0 1 12 16.38zm6.99-11.4a1.58 1.58 0 1 1-1.58-1.58 1.58 1.58 0 0 1 1.58 1.58z"/></svg></a>
+          <a href="#" aria-label="X"><svg viewBox="0 0 24 24"><path d="M17.5 3h3.2l-7 8 8.2 10h-6.4l-5-6.1L4.7 21H1.5l7.5-8.6L1.2 3h6.6l4.5 5.6zm-1.1 16.1h1.8L7.7 4.8H5.8z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.76-1.77C18.25 5 12 5 12 5s-6.25 0-7.84.43A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.76 1.77C5.75 19 12 19 12 19s6.25 0 7.84-.43a2.5 2.5 0 0 0 1.76-1.77A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8l5.2 3.2z"/></svg></a>
+        </div>
+      </div>
+
+      <div>
+        <p class="foot-title">Guide sections</p>
+        <ul class="foot-links">
+          <li><a href="#date">When Christmas is</a></li>
+          <li><a href="#dates2026">2026 dates</a></li>
+          <li><a href="#countdown">Countdown</a></li>
+          <li><a href="#eve">Christmas Eve</a></li>
+          <li><a href="#prepare">Planning</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="foot-title">Quick links</p>
+        <ul class="foot-links">
+          <li><a href="https://whenischristmas.us/" target="_blank" rel="noopener">When is Christmas</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <span>© 2026 Merry Calendar — Christmas date and countdown information</span>
+      <span>Advent · Dec 24 · Dec 25 · Dec 26</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+var toggle=document.getElementById('navToggle'),nav=document.getElementById('nav');
+toggle.addEventListener('click',function(){
+  var open=nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded',open);
+});
+nav.querySelectorAll('a').forEach(function(a){
+  a.addEventListener('click',function(){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');});
+});
+
+document.querySelectorAll('.faq-q').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var item=btn.parentElement,isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i){
+      i.classList.remove('open');
+      i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){item.classList.add('open');btn.setAttribute('aria-expanded','true');}
+  });
+});
+</script>
+</body>
+</html>
+
